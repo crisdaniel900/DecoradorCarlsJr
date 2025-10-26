@@ -1,0 +1,7 @@
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u3\PatronDecorador\PatronDecorador\bin\Debug\PatronDecorador.exe.config
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u3\PatronDecorador\PatronDecorador\bin\Debug\PatronDecorador.exe
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u3\PatronDecorador\PatronDecorador\bin\Debug\PatronDecorador.pdb
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u3\PatronDecorador\PatronDecorador\obj\Debug\PatronDecorador.csproj.AssemblyReference.cache
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u3\PatronDecorador\PatronDecorador\obj\Debug\PatronDecorador.csproj.CoreCompileInputs.cache
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u3\PatronDecorador\PatronDecorador\obj\Debug\PatronDecorador.exe
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u3\PatronDecorador\PatronDecorador\obj\Debug\PatronDecorador.pdb

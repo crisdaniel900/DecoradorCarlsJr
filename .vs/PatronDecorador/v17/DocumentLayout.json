@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|c:\\users\\cris\\onedrive\\documentos\\2025\\7mo\\patrones\\u3\\patrondecorador\\patrondecorador\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|solutionrelative:patrondecorador\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|c:\\users\\cris\\onedrive\\documentos\\2025\\7mo\\patrones\\u3\\patrondecorador\\patrondecorador\\extraquesodecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|solutionrelative:patrondecorador\\extraquesodecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|c:\\users\\cris\\onedrive\\documentos\\2025\\7mo\\patrones\\u3\\patrondecorador\\patrondecorador\\combodecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|solutionrelative:patrondecorador\\combodecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|c:\\users\\cris\\onedrive\\documentos\\2025\\7mo\\patrones\\u3\\patrondecorador\\patrondecorador\\combodoublewestern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|solutionrelative:patrondecorador\\combodoublewestern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|c:\\users\\cris\\onedrive\\documentos\\2025\\7mo\\patrones\\u3\\patrondecorador\\patrondecorador\\combocomponente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|solutionrelative:patrondecorador\\combocomponente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|c:\\users\\cris\\onedrive\\documentos\\2025\\7mo\\patrones\\u3\\patrondecorador\\patrondecorador\\sinlechugadecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|solutionrelative:patrondecorador\\sinlechugadecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|c:\\users\\cris\\onedrive\\documentos\\2025\\7mo\\patrones\\u3\\patrondecorador\\patrondecorador\\refrescograndedecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|solutionrelative:patrondecorador\\refrescograndedecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|c:\\users\\cris\\onedrive\\documentos\\2025\\7mo\\patrones\\u3\\patrondecorador\\patrondecorador\\papasgrandesdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|solutionrelative:patrondecorador\\papasgrandesdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|c:\\users\\cris\\onedrive\\documentos\\2025\\7mo\\patrones\\u3\\patrondecorador\\patrondecorador\\bacondecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|solutionrelative:patrondecorador\\bacondecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|c:\\users\\cris\\onedrive\\documentos\\2025\\7mo\\patrones\\u3\\patrondecorador\\patrondecorador\\comboguacamole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|solutionrelative:patrondecorador\\comboguacamole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|c:\\users\\cris\\onedrive\\documentos\\2025\\7mo\\patrones\\u3\\patrondecorador\\patrondecorador\\combofamousstar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A2A561-A9F0-4080-824F-39BA138D60DB}|PatronDecorador\\PatronDecorador.csproj|solutionrelative:patrondecorador\\combofamousstar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExtraQuesoDecorator.cs",
+              "DocumentMoniker": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\ExtraQuesoDecorator.cs",
+              "RelativeDocumentMoniker": "PatronDecorador\\ExtraQuesoDecorator.cs",
+              "ToolTip": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\ExtraQuesoDecorator.cs",
+              "RelativeToolTip": "PatronDecorador\\ExtraQuesoDecorator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T21:22:01.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BaconDecorator.cs",
+              "DocumentMoniker": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\BaconDecorator.cs",
+              "RelativeDocumentMoniker": "PatronDecorador\\BaconDecorator.cs",
+              "ToolTip": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\BaconDecorator.cs",
+              "RelativeToolTip": "PatronDecorador\\BaconDecorator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T21:21:13.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\Program.cs",
+              "RelativeDocumentMoniker": "PatronDecorador\\Program.cs",
+              "ToolTip": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\Program.cs",
+              "RelativeToolTip": "PatronDecorador\\Program.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAAAH0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T21:15:17.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ComboComponente.cs",
+              "DocumentMoniker": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\ComboComponente.cs",
+              "RelativeDocumentMoniker": "PatronDecorador\\ComboComponente.cs",
+              "ToolTip": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\ComboComponente.cs",
+              "RelativeToolTip": "PatronDecorador\\ComboComponente.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T21:16:09.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ComboDoubleWestern.cs",
+              "DocumentMoniker": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\ComboDoubleWestern.cs",
+              "RelativeDocumentMoniker": "PatronDecorador\\ComboDoubleWestern.cs",
+              "ToolTip": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\ComboDoubleWestern.cs",
+              "RelativeToolTip": "PatronDecorador\\ComboDoubleWestern.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T21:17:24.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ComboDecorator.cs",
+              "DocumentMoniker": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\ComboDecorator.cs",
+              "RelativeDocumentMoniker": "PatronDecorador\\ComboDecorator.cs",
+              "ToolTip": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\ComboDecorator.cs",
+              "RelativeToolTip": "PatronDecorador\\ComboDecorator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T21:20:09.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PapasGrandesDecorator.cs",
+              "DocumentMoniker": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\PapasGrandesDecorator.cs",
+              "RelativeDocumentMoniker": "PatronDecorador\\PapasGrandesDecorator.cs",
+              "ToolTip": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\PapasGrandesDecorator.cs",
+              "RelativeToolTip": "PatronDecorador\\PapasGrandesDecorator.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T21:23:13.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RefrescoGrandeDecorator.cs",
+              "DocumentMoniker": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\RefrescoGrandeDecorator.cs",
+              "RelativeDocumentMoniker": "PatronDecorador\\RefrescoGrandeDecorator.cs",
+              "ToolTip": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\RefrescoGrandeDecorator.cs",
+              "RelativeToolTip": "PatronDecorador\\RefrescoGrandeDecorator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T21:25:39.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SinLechugaDecorator.cs",
+              "DocumentMoniker": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\SinLechugaDecorator.cs",
+              "RelativeDocumentMoniker": "PatronDecorador\\SinLechugaDecorator.cs",
+              "ToolTip": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\SinLechugaDecorator.cs",
+              "RelativeToolTip": "PatronDecorador\\SinLechugaDecorator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T21:26:33.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ComboGuacamole.cs",
+              "DocumentMoniker": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\ComboGuacamole.cs",
+              "RelativeDocumentMoniker": "PatronDecorador\\ComboGuacamole.cs",
+              "ToolTip": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\ComboGuacamole.cs",
+              "RelativeToolTip": "PatronDecorador\\ComboGuacamole.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T21:19:15.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ComboFamousStar.cs",
+              "DocumentMoniker": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\ComboFamousStar.cs",
+              "RelativeDocumentMoniker": "PatronDecorador\\ComboFamousStar.cs",
+              "ToolTip": "C:\\Users\\Cris\\OneDrive\\Documentos\\2025\\7mo\\Patrones\\u3\\PatronDecorador\\PatronDecorador\\ComboFamousStar.cs",
+              "RelativeToolTip": "PatronDecorador\\ComboFamousStar.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T21:18:30.11Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
